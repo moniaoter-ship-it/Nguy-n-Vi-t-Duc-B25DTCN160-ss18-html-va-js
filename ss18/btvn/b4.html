@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách nhân viên Rikkei</title>
+    <link rel="stylesheet" href="b4.css">
+</head>
+<body>
+
+<h1>Danh sách nhân viên Rikkei</h1>
+
+<div class="form">
+    <label>Tên nhân viên</label>
+    <input type="text" id="name">
+
+    <label>Chức vụ</label>
+    <input type="text" id="position">
+
+    <button onclick="addEmployee()">Thêm nhân viên</button>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>STT</th>
+            <th>Tên</th>
+            <th>Chức vụ</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<div class="pagination" id="pagination"></div>
+
+<script src="b4.js"></script>
+</body>
+</html>
